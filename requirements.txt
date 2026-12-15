@@ -1,0 +1,8 @@
+flask
+psycopg2-binary
+requests
+opencv-python
+numpy
+pillow
+ultralytics
+vosk

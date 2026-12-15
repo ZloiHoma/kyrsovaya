@@ -1,0 +1,17 @@
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+models/
+*.pt
+*.onnx
+*.bin
+
+*.log
+.DS_Store
+*.code-workspace
+.vscode/
+.idea/
